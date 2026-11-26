@@ -1,0 +1,10 @@
+@model Tutor
+@{ ViewData["Title"] = "Editar tutor"; }
+
+<h2>Editar tutor</h2>
+<form asp-action="Edit" method="post">
+    <input type="hidden" asp-for="Id" />
+    <partial name="_Form" model="Model" />
+    <button type="submit" class="btn btn-success">Salvar</button>
+    <a class="btn btn-secondary" asp-action="Index">Voltar</a>
+</form>

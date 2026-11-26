@@ -1,0 +1,27 @@
+@{ ViewData["Title"] = "Início"; }
+
+<div class="text-center mb-4">
+    <h1>Bem-vindo à Clínica Veterinária 🐶🐱</h1>
+    <p class="lead">Gerencie tutores e seus animais de forma simples.</p>
+</div>
+
+<div class="row text-center">
+    <div class="col-md-6 mb-3">
+        <div class="card border-success">
+            <div class="card-body">
+                <h2>@ViewBag.TotalTutores</h2>
+                <p>Tutores cadastrados</p>
+                <a class="btn btn-success" asp-controller="Tutores" asp-action="Index">Ver tutores</a>
+            </div>
+        </div>
+    </div>
+    <div class="col-md-6 mb-3">
+        <div class="card border-success">
+            <div class="card-body">
+                <h2>@ViewBag.TotalAnimais</h2>
+                <p>Animais cadastrados</p>
+                <a class="btn btn-success" asp-controller="Animais" asp-action="Index">Ver animais</a>
+            </div>
+        </div>
+    </div>
+</div>

@@ -1,0 +1,14 @@
+@model Animal
+@{ ViewData["Title"] = "Detalhes do animal"; }
+
+<h2>Detalhes do animal</h2>
+<dl class="row">
+    <dt class="col-sm-2">@Html.DisplayNameFor(m => m.Nome)</dt><dd class="col-sm-10">@Model.Nome</dd>
+    <dt class="col-sm-2">@Html.DisplayNameFor(m => m.Especie)</dt><dd class="col-sm-10">@Model.Especie</dd>
+    <dt class="col-sm-2">@Html.DisplayNameFor(m => m.Raca)</dt><dd class="col-sm-10">@Model.Raca</dd>
+    <dt class="col-sm-2">@Html.DisplayNameFor(m => m.Idade)</dt><dd class="col-sm-10">@Model.Idade ano(s)</dd>
+    <dt class="col-sm-2">@Html.DisplayNameFor(m => m.TutorId)</dt>
+    <dd class="col-sm-10"><a asp-controller="Tutores" asp-action="Details" asp-route-id="@Model.TutorId">@Model.Tutor?.Nome</a></dd>
+</dl>
+<a class="btn btn-warning" asp-action="Edit" asp-route-id="@Model.Id">Editar</a>
+<a class="btn btn-secondary" asp-action="Index">Voltar</a>

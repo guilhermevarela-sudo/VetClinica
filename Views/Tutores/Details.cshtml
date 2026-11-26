@@ -1,0 +1,26 @@
+@model Tutor
+@{ ViewData["Title"] = "Detalhes do tutor"; }
+
+<h2>Detalhes do tutor</h2>
+<dl class="row">
+    <dt class="col-sm-2">@Html.DisplayNameFor(m => m.Nome)</dt><dd class="col-sm-10">@Model.Nome</dd>
+    <dt class="col-sm-2">@Html.DisplayNameFor(m => m.Telefone)</dt><dd class="col-sm-10">@Model.Telefone</dd>
+    <dt class="col-sm-2">@Html.DisplayNameFor(m => m.Email)</dt><dd class="col-sm-10">@Model.Email</dd>
+</dl>
+
+<h4>Animais deste tutor</h4>
+@if (Model.Animais.Any())
+{
+    <ul>
+        @foreach (var a in Model.Animais)
+        {
+            <li><a asp-controller="Animais" asp-action="Details" asp-route-id="@a.Id">@a.Nome</a> (@a.Especie)</li>
+        }
+    </ul>
+}
+else
+{
+    <p class="text-muted">Nenhum animal cadastrado.</p>
+}
+<a class="btn btn-warning" asp-action="Edit" asp-route-id="@Model.Id">Editar</a>
+<a class="btn btn-secondary" asp-action="Index">Voltar</a>
