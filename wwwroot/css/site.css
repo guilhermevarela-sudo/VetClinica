@@ -1,0 +1,144 @@
+:root {
+    --bg-main: #0b1120;
+    --bg-surface: #111827;
+    --bg-surface-hover: #1e293b;
+    --border-color: rgba(148, 163, 184, 0.16);
+    --emerald: #10b981;
+    --emerald-hover: #059669;
+    --text-primary: #f8fafc;
+    --text-muted: #94a3b8;
+}
+
+body {
+    font-family: 'Plus Jakarta Sans', sans-serif;
+    background-color: var(--bg-main);
+    background-image: radial-gradient(circle at top right, rgba(16, 185, 129, 0.08), transparent 40%);
+    color: var(--text-primary);
+}
+
+.text-emerald {
+    color: var(--emerald);
+}
+
+.navbar {
+    background-color: rgba(11, 17, 32, 0.85);
+    backdrop-filter: blur(12px);
+}
+
+.brand-icon {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 34px;
+    height: 34px;
+    border-radius: 10px;
+    background: linear-gradient(135deg, #10b981, #0d9488);
+    color: #fff;
+    font-size: 1.1rem;
+}
+
+.nav-link {
+    color: var(--text-muted) !important;
+    font-weight: 500;
+    transition: all 0.2s ease;
+}
+
+.nav-link:hover {
+    color: var(--text-primary) !important;
+    background-color: rgba(255, 255, 255, 0.06);
+}
+
+.card-vet {
+    background-color: var(--bg-surface);
+    border: 1px solid var(--border-color);
+    border-radius: 16px;
+    padding: 1.5rem;
+    transition: transform 0.2s ease, border-color 0.2s ease;
+}
+
+.card-vet:hover {
+    transform: translateY(-3px);
+    border-color: rgba(16, 185, 129, 0.45);
+}
+
+.btn-emerald {
+    background-color: var(--emerald);
+    border-color: var(--emerald);
+    color: #042f2e;
+    font-weight: 600;
+    border-radius: 10px;
+    padding: 0.55rem 1.15rem;
+    transition: all 0.2s ease;
+}
+
+.btn-emerald:hover {
+    background-color: var(--emerald-hover);
+    border-color: var(--emerald-hover);
+    color: #fff;
+}
+
+.btn {
+    border-radius: 10px;
+    font-weight: 500;
+}
+
+table {
+    width: 100%;
+    border-collapse: separate;
+    border-spacing: 0;
+    background-color: var(--bg-surface);
+    border: 1px solid var(--border-color);
+    border-radius: 14px;
+    overflow: hidden;
+    margin-top: 1rem;
+}
+
+table thead th {
+    background-color: rgba(30, 41, 59, 0.8);
+    color: var(--text-muted);
+    font-size: 0.8rem;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    padding: 0.9rem 1rem;
+    border-bottom: 1px solid var(--border-color);
+}
+
+table tbody td {
+    padding: 0.9rem 1rem;
+    border-bottom: 1px solid var(--border-color);
+    vertical-align: middle;
+}
+
+table tbody tr:last-child td {
+    border-bottom: none;
+}
+
+table tbody tr:hover {
+    background-color: var(--bg-surface-hover);
+}
+
+input:not([type="submit"]):not([type="checkbox"]):not([type="radio"]),
+select,
+textarea {
+    background-color: #0f172a !important;
+    border: 1px solid var(--border-color) !important;
+    color: var(--text-primary) !important;
+    border-radius: 10px !important;
+    padding: 0.6rem 0.85rem !important;
+}
+
+input:focus,
+select:focus,
+textarea:focus {
+    border-color: var(--emerald) !important;
+    box-shadow: 0 0 0 3px rgba(16, 185, 129, 0.2) !important;
+    outline: none;
+}
+
+.field-validation-error,
+span.text-danger {
+    font-size: 0.85rem;
+    color: #f87171 !important;
+    margin-top: 0.25rem;
+    display: block;
+}

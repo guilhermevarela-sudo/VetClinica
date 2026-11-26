@@ -9,8 +9,6 @@ public class AnimaisController : Controller
 {
     private readonly DadosService _dados;
     public AnimaisController(DadosService dados) => _dados = dados;
-
-    // Lista suspensa de tutores
     private void CarregarTutores(int? selecionado = null) =>
         ViewBag.Tutores = new SelectList(_dados.Tutores, "Id", "Nome", selecionado);
 

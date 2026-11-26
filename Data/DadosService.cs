@@ -2,7 +2,6 @@ using VetClinica.Models;
 
 namespace VetClinica.Data;
 
-// Armazenamento em memória (listas). Os dados se perdem ao reiniciar.
 public class DadosService
 {
     public List<Tutor> Tutores { get; } = new();
@@ -22,7 +21,6 @@ public class DadosService
     public Tutor AddTutor(Tutor t) { t.Id = _proxTutor++; Tutores.Add(t); return t; }
     public Animal AddAnimal(Animal a) { a.Id = _proxAnimal++; Animais.Add(a); return a; }
 
-    // Preenche a navegação Animal -> Tutor
     public Animal ComTutor(Animal a)
     {
         a.Tutor = Tutores.FirstOrDefault(t => t.Id == a.TutorId);
